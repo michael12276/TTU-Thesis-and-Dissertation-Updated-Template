@@ -4,7 +4,7 @@
 This document structure builds off the thesis/dissertation template produced by Chris Monico, Department of Mathematics and Statistics, Texas Tech University (c.monico@ttu.edu) in March 2026, later modified by Michael L. Brown, Atmospheric Sciences Group, Texas Tech University (Michael.L.Brown@ttu.edu) with the assistance of LLMs, to match more of the structure and style provided in a previous template by Aaron Hill, formerly of the Atmospheric Sciences Group, Texas Tech University (aaron.hill@ttu.edu, now affiliated with the University of Oklahoma, ahill@ou.edu). This format is designed to match the PDF accessibility performance of the template made by Chris Monico, and needs to be compiled via LuaLaTex, and works with the version available in Overleaf as of July 13th, 2026. In regards to the utilization of LLMs in the creation of this template, ethical procedures were followed with human verification of the code and inspection of the compiled document, though not every edge case has been accounted for, as well as consideration for unique LaTeX syntax quirks that can and will likely be encountered.  
  - Michael L. Brown, August 21st, 2026                              
 
-Original documentation/comments; note several significant changes have been made to this class beyond either the Chris Monico or the Aaron Hill versions of the document
+Original documentation/comments; note several significant changes have been made to this template beyond either the Chris Monico or the Aaron Hill versions of the document.
 
  TTU Mathematics and Statistics (Chris Monico) Version:
  v. 1.22, 3/5/2026, CJM : Fixed \section, \subsection, \subsubsection def's. 
